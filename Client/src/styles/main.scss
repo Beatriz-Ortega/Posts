@@ -1,0 +1,22 @@
+@import "bootstrap/scss/bootstrap";
+
+body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  max-width: 900px;
+}
+
+.table {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.btn-create {
+  padding: 10px 30px;
+  font-weight: 600;
+  border-radius: 50px;
+}
